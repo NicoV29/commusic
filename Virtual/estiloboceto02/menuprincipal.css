@@ -1,0 +1,209 @@
+* {
+    margin: 0px;
+    padding: 0px;
+
+}
+
+/* body */ /* {
+    background-image: url("../imagenes/fondo.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /* Importante para que se vea bien en móvil */
+    
+
+
+/* El encabezado de la página */
+header {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    background-color: #f0eedd;
+    /* position: sticky;
+    top: 0;
+    z-index: 100; */
+}
+
+.img-header {
+    width: 70px;
+    height: 70px;
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 3px 3px 3px #080a0a;
+}
+
+.titulo {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 25px;
+    text-shadow: 2px 2px 4px #004f39;
+}
+
+.enlace-header {
+    color: #004f39;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 40px;
+    text-align: center;
+    text-shadow: 2px 2px 4px #080a0a;
+}
+
+.menu-header {
+    display: grid;
+    
+    grid-template-columns: 25% 25% 25% 25%;
+    width: 1345px ;
+    background-color: #f0eedd;
+    /* border: 2px solid #004f39; */
+    border-top: 2px solid #797d7c;
+    border-bottom: 2px solid #797d7c;
+    box-shadow: 0px 2px 4px #080a0a;
+}
+
+.border-right {
+    border-right: 2px solid #797d7c;
+}
+
+.inicio-header {
+    text-decoration: none;
+    color: #004f39;
+    width: 100px;
+    text-shadow: 2px 2px 4px #080a0a;
+    /* margin: 140px; */
+    text-align: center;
+}
+
+.nosotros-header {
+    text-decoration: none;
+    color: #004f39;
+    width: 100px;
+    text-shadow: 2px 2px 4px #080a0a;
+   /*  margin: 130px; */
+    text-align: center;
+}
+
+.guitarras-header {
+    text-decoration: none;
+    color: #004f39;
+    width: 100px;
+    text-shadow: 2px 2px 4px #080a0a;
+    /* margin: 125px; */
+    text-align: center;
+}
+
+.contacto-header {
+    text-decoration: none;
+    color: #004f39;
+    width: 100px;
+    text-shadow: 2px 2px 4px #080a0a;
+    /* margin: 130px; */
+    text-align: center;
+}
+
+
+/* Termina el encabezado de la página */
+
+
+/* Contenido principal */
+
+
+
+.grancontent {
+    /* border: 2px solid #090908; */
+    display: grid;
+    background-color: #989e9c;
+    color: #fffaca;
+    grid-template-columns: 33% 33% 33%;
+}
+
+.box-content {
+    display: grid;
+    grid-template-columns: 100%;
+    /* border: 2px solid #fffaca; */
+    width: 300px;
+    /* background-color: #004f39; */
+    color: #f0eedd;
+    margin: 50px;
+}
+
+.box-content2 {
+    /* border: 2px solid #fffaca; */
+    display: grid;
+    grid-template-columns: 50% 50%;
+    width: 840px;
+
+
+}
+
+.box {
+    /* border: 2px solid #fffaca; */
+    background-color: #f0eedd;
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    margin: 50px;
+    box-shadow: 4px 4px 4px #080a0a;
+}
+
+
+
+
+.image {
+    /* border: 2px solid #fffaca; */
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.video {
+    /* border: 2px solid #fffaca; */
+    width: 300px;
+    height: 300px;
+    margin: auto;
+}
+
+.text {
+    color: #004f39;
+    background-color: #f0eedd;
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    border-radius: 5%;
+    box-shadow: 6px 6px 6px #080a0a;
+    transition: all 0.5s ease;
+    cursor: pointer
+}
+.text:hover{
+    transform: scale(1.2);
+}
+/* Comienza el pie de página */
+
+footer {
+    display: grid;
+    height: 100px;
+    grid-template-columns: 50% 50%;
+    text-align: center;
+    background-color: #151613;
+    color: #004f39;
+    align-items: center;
+}
+
+.parrafone {
+    height: 60px;
+    background-color: #f0eedd;
+    margin: 25px;
+    text-align: center;
+    text-shadow: 3px 3px 3px #080a0a;
+}
+
+.parrafotwo {
+    height: 60px;
+    background-color: #f0eedd;
+    margin: 25px;
+    text-align: center;
+    text-shadow: 3px 3px 3px #080a0a;
+}
+
